@@ -13,8 +13,9 @@ public class CustomPitchedTypewriterEffect : TextMeshProTypewriterEffect
         // Look up character's MinPitch and MaxPitch field values in the Dialogue Database
         var actorName = DialogueManager.currentConversationState.subtitle.speakerInfo.nameInDatabase;
         var actor = DialogueManager.masterDatabase.GetActor(actorName);
-        if (actor.FieldExists("MinPitch"))
+        if (actor.FieldExists("MinimumPitch"))
         {
+            Debug.Log("field exists");
             _minimumPitch = actor.LookupFloat("MinimumPitch");
             _maximumPitch = actor.LookupFloat("MaximumPitch");
         }
