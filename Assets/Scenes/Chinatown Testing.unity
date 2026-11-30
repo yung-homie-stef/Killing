@@ -814,7 +814,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 275531571}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e63c84c4b33641c458faad74b8daf9e6, type: 3}
   m_Name: 
@@ -1607,7 +1607,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3557471665823117388, guid: e1b8ecd22150b784cb4c2e91f1e4321a, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 141.9
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3725461898993872700, guid: e1b8ecd22150b784cb4c2e91f1e4321a, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -6336,18 +6336,16 @@ MonoBehaviour:
   m_GameObject: {fileID: 1500624017}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a64578247383140469c45370654a984a, type: 3}
+  m_Script: {fileID: 11500000, guid: ee09c9fb69d68754797e25d3d58001fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  actor: Charon
+  actor: Zekiel
   persistentDataName: 
   portrait: {fileID: 0}
   spritePortrait: {fileID: 0}
   cameraAngles: {fileID: 0}
   audioSource: {fileID: 0}
-  barkUISettings:
-    barkUI: {fileID: 0}
-    barkUIOffset: {x: 0, y: 2, z: 0}
+  barkUISettings: {barkUI: {fileID: 0}, barkUIOffset: {x: 0, y: 2, z: 0}}
   standardDialogueUISettings:
     subtitlePanelNumber: 0
     customSubtitlePanel: {fileID: 0}
@@ -6361,7 +6359,13 @@ MonoBehaviour:
     applyColorToPrependedName: 0
     prependActorNameSeparator: ': '
     prependActorNameFormat: '{0}{1}'
-    subtitleColor: {r: 1, g: 1, b: 1, a: 1}
+    subtitleColor:
+      r: 1
+      g: 1
+      b: 1
+      a: 1
+  mimumumDialoguePitch: 0
+  maximumDialoguePitch: 2
 --- !u!4 &1503478012 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 6dce315085880b54bb54a789b1c3b267, type: 3}

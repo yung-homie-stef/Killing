@@ -47,13 +47,21 @@ MonoBehaviour:
       type: 3
       typeString: CustomFieldType_Files
     - title: Description
-      value: Protagonist
+      value: Protagonist.
       type: 0
       typeString: CustomFieldType_Actor
     - title: IsPlayer
       value: True
       type: 2
       typeString: CustomFieldType_Boolean
+    - title: MinimumPitch
+      value: 2.65
+      type: 1
+      typeString: CustomFieldType_Number
+    - title: MaximumPitch
+      value: 2.8
+      type: 0
+      typeString: CustomFieldType_Text
     portrait: {fileID: 0}
     spritePortrait: {fileID: 0}
     alternatePortraits: []
@@ -63,7 +71,7 @@ MonoBehaviour:
     - title: Name
       value: Clarissa
       type: 0
-      typeString: 
+      typeString: CustomFieldType_Text
     - title: Pictures
       value: '[]'
       type: 3
@@ -79,7 +87,7 @@ MonoBehaviour:
     - title: Display Name
       value: Clarissa
       type: 0
-      typeString: 
+      typeString: CustomFieldType_Text
     portrait: {fileID: 0}
     spritePortrait: {fileID: 0}
     alternatePortraits: []
@@ -87,9 +95,9 @@ MonoBehaviour:
   - id: 6
     fields:
     - title: Name
-      value: Charon
+      value: Zekiel
       type: 0
-      typeString: 
+      typeString: CustomFieldType_Text
     - title: Pictures
       value: '[]'
       type: 3
@@ -102,6 +110,14 @@ MonoBehaviour:
       value: False
       type: 2
       typeString: CustomFieldType_Boolean
+    - title: MinimumPitch
+      value: 2
+      type: 1
+      typeString: CustomFieldType_Number
+    - title: MaximumPitch
+      value: 2.3
+      type: 0
+      typeString: CustomFieldType_Text
     portrait: {fileID: 0}
     spritePortrait: {fileID: 0}
     alternatePortraits: []
@@ -111,7 +127,7 @@ MonoBehaviour:
     - title: Name
       value: Client
       type: 0
-      typeString: 
+      typeString: CustomFieldType_Text
     - title: Pictures
       value: '[]'
       type: 3
