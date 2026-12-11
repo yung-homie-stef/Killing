@@ -1,13 +1,28 @@
 fileFormatVersion: 2
-guid: 06d8d2bc35c10d34aa8ccc38f8580a2f
+guid: d585b9355f35f07419208388f2c53123
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: asian_spa_1
+    second: {fileID: 2100000, guid: b2bf4c9674d4fe24a9aa33f7d93ec75b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: asian_spa_2
+    second: {fileID: 2100000, guid: 87e3820eb04e6c546af8d79e40a80a90, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: window_glass
+    second: {fileID: 2100000, guid: 204407828b4cb9047b4e54d721ed8339, type: 2}
   materials:
     materialImportMode: 2
-    materialName: 0
-    materialSearch: 1
+    materialName: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
